@@ -1,0 +1,327 @@
+{
+  "objective": "C[u]=(Q/lambda)(1-F)+fluence",
+  "propagator": "vectorized Lindblad matrix exponential on each constant-control interval",
+  "sse_integrator": "stochastic Heun",
+  "n_steps": 200,
+  "refinement": {
+    "n_steps": 400,
+    "coupling": "Brownian bridge on the published run's increments",
+    "ess": {
+      "final": 1.0986263416914286,
+      "median": 1.0375254193127763,
+      "minimum": 1.0,
+      "maximum": 3.273816148133196,
+      "fraction_below_10": 1.0
+    },
+    "fidelity": 0.8766924299007781,
+    "infidelity_cost": 98.6460560793775,
+    "fluence": 115.3694030124629,
+    "cost": 214.0154590918404,
+    "grad_norm": 188.61660026833994,
+    "grad_rms": 21.087976994245658
+  },
+  "q": 200000.0,
+  "lam": 250.0,
+  "time": 5.0,
+  "n_pulses": 20,
+  "n_traj": 3000,
+  "n_iterations": 150,
+  "smooth": 7,
+  "zero": {
+    "fidelity": 0.2523671717039279,
+    "infidelity_cost": 598.1062626368577,
+    "fluence": 0.0,
+    "cost": 598.1062626368577,
+    "grad_norm": 593.9680616751174,
+    "grad_rms": 66.4076481184675
+  },
+  "published": {
+    "pulse_key": 11,
+    "noise_seed": 4,
+    "published": true,
+    "ess": {
+      "final": 2.3318098388960697,
+      "median": 1.021856150378718,
+      "minimum": 1.0,
+      "maximum": 3.871370954339628,
+      "fraction_below_10": 1.0
+    },
+    "fidelity": 0.8659669696879199,
+    "infidelity_cost": 107.2264242496641,
+    "fluence": 108.75340846121864,
+    "cost": 215.97983271088276,
+    "grad_norm": 201.03091248562527,
+    "grad_rms": 22.475939294833466
+  },
+  "ce_seeds": [
+    {
+      "pulse_key": 11,
+      "noise_seed": 4,
+      "published": true,
+      "ess": {
+        "final": 2.3318098388960697,
+        "median": 1.021856150378718,
+        "minimum": 1.0,
+        "maximum": 3.871370954339628,
+        "fraction_below_10": 1.0
+      },
+      "fidelity": 0.8659669696879199,
+      "infidelity_cost": 107.2264242496641,
+      "fluence": 108.75340846121864,
+      "cost": 215.97983271088276,
+      "grad_norm": 201.03091248562527,
+      "grad_rms": 22.475939294833466
+    },
+    {
+      "pulse_key": 0,
+      "noise_seed": 1,
+      "published": false,
+      "ess": {
+        "final": 3.4757762606750284,
+        "median": 1.0406004299814615,
+        "minimum": 1.0,
+        "maximum": 3.5509091292336143,
+        "fraction_below_10": 1.0
+      },
+      "fidelity": 0.8665682364478196,
+      "infidelity_cost": 106.74541084174436,
+      "fluence": 112.62286826353694,
+      "cost": 219.36827910528132,
+      "grad_norm": 203.7700300823108,
+      "grad_rms": 22.782181952061205
+    },
+    {
+      "pulse_key": 2,
+      "noise_seed": 3,
+      "published": false,
+      "ess": {
+        "final": 1.0008990529931803,
+        "median": 1.0592375868602937,
+        "minimum": 1.0,
+        "maximum": 4.963104105169746,
+        "fraction_below_10": 1.0
+      },
+      "fidelity": 0.8617511391876769,
+      "infidelity_cost": 110.5990886498585,
+      "fluence": 107.91391749297125,
+      "cost": 218.51300614282974,
+      "grad_norm": 194.21764793840228,
+      "grad_rms": 21.71419316101947
+    },
+    {
+      "pulse_key": 7,
+      "noise_seed": 8,
+      "published": false,
+      "ess": {
+        "final": 2.181437919040998,
+        "median": 1.1153479012026273,
+        "minimum": 1.0,
+        "maximum": 2.56190454279245,
+        "fraction_below_10": 1.0
+      },
+      "fidelity": 0.841496553630258,
+      "infidelity_cost": 126.80275709579361,
+      "fluence": 96.48158724866795,
+      "cost": 223.28434434446154,
+      "grad_norm": 243.40615492596012,
+      "grad_rms": 27.213635427814605
+    },
+    {
+      "pulse_key": 13,
+      "noise_seed": 21,
+      "published": false,
+      "ess": {
+        "final": 2.5246845576758528,
+        "median": 1.1028263289834337,
+        "minimum": 1.0,
+        "maximum": 4.065078877863294,
+        "fraction_below_10": 1.0
+      },
+      "fidelity": 0.8505304752913805,
+      "infidelity_cost": 119.57561976689561,
+      "fluence": 101.31408461767967,
+      "cost": 220.88970438457528,
+      "grad_norm": 236.10050581091718,
+      "grad_rms": 26.39683902576475
+    }
+  ],
+  "ce_summary": {
+    "fidelity": {
+      "mean": 0.8572626748490109,
+      "std": 0.00976112315873051,
+      "values": [
+        0.8659669696879199,
+        0.8665682364478196,
+        0.8617511391876769,
+        0.841496553630258,
+        0.8505304752913805
+      ]
+    },
+    "infidelity_cost": {
+      "mean": 114.18986012079124,
+      "std": 7.80889852698441,
+      "values": [
+        107.2264242496641,
+        106.74541084174436,
+        110.5990886498585,
+        126.80275709579361,
+        119.57561976689561
+      ]
+    },
+    "fluence": {
+      "mean": 105.4171732168149,
+      "std": 5.761358717166879,
+      "values": [
+        108.75340846121864,
+        112.62286826353694,
+        107.91391749297125,
+        96.48158724866795,
+        101.31408461767967
+      ]
+    },
+    "cost": {
+      "mean": 219.6070333376061,
+      "std": 2.4322148231082976,
+      "values": [
+        215.97983271088276,
+        219.36827910528132,
+        218.51300614282974,
+        223.28434434446154,
+        220.88970438457528
+      ]
+    },
+    "grad_norm": {
+      "mean": 215.70505024864315,
+      "std": 20.014041528073733,
+      "values": [
+        201.03091248562527,
+        203.7700300823108,
+        194.21764793840228,
+        243.40615492596012,
+        236.10050581091718
+      ]
+    }
+  },
+  "ce_ess_median": {
+    "mean": 1.0679736794813068,
+    "std": 0.03580911798414131,
+    "values": [
+      1.021856150378718,
+      1.0406004299814615,
+      1.0592375868602937,
+      1.1153479012026273,
+      1.1028263289834337
+    ]
+  },
+  "direct_starts": [
+    {
+      "start": "zero",
+      "fidelity": 0.9259018755547727,
+      "infidelity_cost": 59.27849955618187,
+      "fluence": 124.43829570654283,
+      "cost": 183.7167952627247,
+      "grad_norm": 2.2014856566177826e-05,
+      "grad_rms": 2.461335789844061e-06,
+      "success": true,
+      "nit": 27,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "start": "normal-0",
+      "fidelity": 0.9259018716254824,
+      "infidelity_cost": 59.27850269961405,
+      "fluence": 124.43829256311112,
+      "cost": 183.71679526272519,
+      "grad_norm": 2.1106844601380453e-05,
+      "grad_rms": 2.3598169659605572e-06,
+      "success": true,
+      "nit": 28,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "start": "normal-1",
+      "fidelity": 0.9259018721000501,
+      "infidelity_cost": 59.278502319959884,
+      "fluence": 124.43829294276594,
+      "cost": 183.7167952627258,
+      "grad_norm": 2.2464715136232235e-05,
+      "grad_rms": 2.5116315069891866e-06,
+      "success": true,
+      "nit": 31,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "start": "normal-2",
+      "fidelity": 0.9259018733873239,
+      "infidelity_cost": 59.278501290140895,
+      "fluence": 124.43829397258457,
+      "cost": 183.71679526272547,
+      "grad_norm": 2.331137526291147e-05,
+      "grad_rms": 2.606290986843854e-06,
+      "success": true,
+      "nit": 31,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "start": "normal-3",
+      "fidelity": 0.92590188117992,
+      "infidelity_cost": 59.278495056063996,
+      "fluence": 124.43830020666394,
+      "cost": 183.71679526272794,
+      "grad_norm": 9.134737492090574e-05,
+      "grad_rms": 1.0212946994465236e-05,
+      "success": true,
+      "nit": 29,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "start": "normal-4",
+      "fidelity": 0.9259018722140127,
+      "infidelity_cost": 59.278502228789876,
+      "fluence": 124.43829303393468,
+      "cost": 183.71679526272456,
+      "grad_norm": 2.1606467874507335e-05,
+      "grad_rms": 2.41567654605319e-06,
+      "success": true,
+      "nit": 33,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "start": "normal-5",
+      "fidelity": 0.9259018747234463,
+      "infidelity_cost": 59.27850022124295,
+      "fluence": 124.43829504148154,
+      "cost": 183.71679526272447,
+      "grad_norm": 1.3185002836128373e-05,
+      "grad_rms": 1.4741281312555281e-06,
+      "success": true,
+      "nit": 29,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "start": "normal-11",
+      "fidelity": 0.9259018773686611,
+      "infidelity_cost": 59.27849810507109,
+      "fluence": 124.43829715765315,
+      "cost": 183.71679526272425,
+      "grad_norm": 4.211563016270796e-05,
+      "grad_rms": 4.708670597952776e-06,
+      "success": true,
+      "nit": 30,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    }
+  ],
+  "direct_best": {
+    "start": "normal-11",
+    "fidelity": 0.9259018773686611,
+    "infidelity_cost": 59.27849810507109,
+    "fluence": 124.43829715765315,
+    "cost": 183.71679526272425,
+    "grad_norm": 4.211563016270796e-05,
+    "grad_rms": 4.708670597952776e-06,
+    "success": true,
+    "nit": 30,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+  },
+  "seconds": 145.12573433294892
+}
